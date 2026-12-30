@@ -6,8 +6,8 @@ A clean, responsive Flutter SaaS-style admin directory app built for the Teammit
 
 A 1 min 05 sec walkthrough recorded from the Android release APK (`720×1600`, H.264 MP4) demonstrating the redesigned customer cards, `Page 1 / 11 → Page 2 / 11` pagination with initials fallback avatars, pull-to-refresh, debounced server-side search (`"john"`), empty search (`"zzzx"` → `"No customers found"`), redesigned customer profile screen with gradient hero banner & quick copy buttons, and the in-app **true-black (`#000000`) dark mode** toggle:
 
-- [Watch / Download Demo Video (`demo/customer_directory_demo.mp4`)](https://github.com/shankarmohandev/customer-directory-flutter/blob/main/demo/customer_directory_demo.mp4)
-- [Download Release APK (GitHub Releases)](https://github.com/shankarmohandev/customer-directory-flutter/releases/latest)
+- [Watch Demo Video on Google Drive](https://drive.google.com/file/d/1Gw1co1n8SzMK3wlPcfL6xx-zCzDr9wOI/view)
+- [Download Release APK on Google Drive](https://drive.google.com/file/d/1tcdBev_DQtBxGtco0vTjBqjKwwp8NyWG/view)
 
 ## Screenshots
 
